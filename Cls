@@ -1,5 +1,6 @@
 public class Cls{
 public static void main(String[] args){
 System.out.println("Welcome tdo GitRepo2");
+System.out.println("line 2 added");
 }
 }
